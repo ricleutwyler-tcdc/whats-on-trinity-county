@@ -1,97 +1,7 @@
 {
- "as_of": "2026-11-19",
+ "as_of": "2026-11-29",
  "source": "https://events.trinitycommunitydev.org/",
  "events": [
-  {
-   "date": "2026-11-19",
-   "day_label": "Thu · Nov 19",
-   "title": "Great American Smokeout",
-   "where": "Participating locations around the county",
-   "town": "Other",
-   "category": "Community",
-   "url": "https://events.trinitycommunitydev.org/#ev-2026-11-19-great-american-smokeout"
-  },
-  {
-   "date": "2026-11-19",
-   "day_label": "Thu · Nov 19 · 4–6 PM",
-   "title": "Roderick/Hayfork Senior Center Drive-Through Dinner",
-   "where": "Roderick/Hayfork Senior Center, 90-A Coral Road, Hayfork",
-   "town": "Hayfork",
-   "category": "Food & Fundraisers",
-   "url": "https://events.trinitycommunitydev.org/#ev-2026-11-19-roderick-hayfork-senior-center-drive-thr"
-  },
-  {
-   "date": "2026-11-20",
-   "day_label": "Fri · Nov 20 · 7–9 PM",
-   "title": "Line dancing at the Tangle Blue Saloon",
-   "where": "Tangle Blue Saloon, 160 Nugget Lane, Weaverville",
-   "town": "Weaverville",
-   "category": "Dance",
-   "url": "https://events.trinitycommunitydev.org/#ev-2026-11-20-line-dancing-at-the-tangle-blue-saloon"
-  },
-  {
-   "date": "2026-11-21",
-   "day_label": "Sat · Nov 21 · 10 AM–12 PM",
-   "title": "Pine Nut Bead Necklaces",
-   "where": "Wintu Educational & Cultural Council, 140 S. Miner St., Weaverville",
-   "town": "Weaverville",
-   "category": "Talks & Learning",
-   "url": "https://events.trinitycommunitydev.org/#ev-2026-11-21-pine-nut-bead-necklaces"
-  },
-  {
-   "date": "2026-11-21",
-   "day_label": "Sat · Nov 21 · 3–10 PM",
-   "title": "TAPACAPALOOZA II",
-   "where": "Trinity Alps Performing Arts Center, 30 Arbuckle Court, Weaverville",
-   "town": "Weaverville",
-   "category": "Music",
-   "url": "https://events.trinitycommunitydev.org/#ev-2026-11-21-tapacapalooza-ii"
-  },
-  {
-   "date": "2026-11-21",
-   "day_label": "Sat · Nov 21 · 8–11 AM",
-   "title": "VFW Breakfasts",
-   "where": "Hayfork VFW Post 9546, 9201 Highway 3, and Veterans Memorial Hall, Weaverville",
-   "town": "Hayfork",
-   "category": "Food & Fundraisers",
-   "url": "https://events.trinitycommunitydev.org/#ev-2026-11-21-vfw-breakfasts"
-  },
-  {
-   "date": "2026-11-25",
-   "day_label": "Wed · Nov 25 · 11 AM–1 PM",
-   "title": "Weaverville Church of the Nazarene Soup Kitchen",
-   "where": "Douglas City Fire Station, Steiner Flat Road",
-   "town": "Douglas City",
-   "category": "Food & Fundraisers",
-   "url": "https://events.trinitycommunitydev.org/#ev-2026-11-25-weaverville-church-of-the-nazarene-soup-"
-  },
-  {
-   "date": "2026-11-26",
-   "day_label": "Thu · Nov 26 · 9 AM",
-   "title": "Trinity High School Turkey Trot",
-   "where": "Trinity High School track, Weaverville",
-   "town": "Weaverville",
-   "category": "Sports",
-   "url": "https://events.trinitycommunitydev.org/#ev-2026-11-26-trinity-high-school-turkey-trot"
-  },
-  {
-   "date": "2026-11-27",
-   "day_label": "Fri · Nov 27",
-   "title": "Mountain Magic Christmas",
-   "where": "Downtown Weaverville",
-   "town": "Weaverville",
-   "category": "Festival",
-   "url": "https://events.trinitycommunitydev.org/#ev-2026-11-27-mountain-magic-christmas"
-  },
-  {
-   "date": "2026-11-28",
-   "day_label": "Sat · Nov 28 · 3–7 PM",
-   "title": "Lewiston Fireworks & Bridge Lighting",
-   "where": "Lewiston",
-   "town": "Lewiston",
-   "category": "Festival",
-   "url": "https://events.trinitycommunitydev.org/#ev-2026-11-28-lewiston-fireworks-bridge-lighting"
-  },
   {
    "date": "2026-12-04",
    "day_label": "Fri · Dec 4 · 5:30 PM",
@@ -118,6 +28,114 @@
    "town": "Weaverville",
    "category": "Music",
    "url": "https://events.trinitycommunitydev.org/#ev-2026-12-04-trinity-players-members-only-karaoke-nig"
+  },
+  {
+   "date": "2026-12-05",
+   "day_label": "Sat · Dec 5 · 11 AM–6 PM",
+   "title": "Mountain Magic Christmas",
+   "where": "Downtown Weaverville",
+   "town": "Weaverville",
+   "category": "Festival",
+   "url": "https://events.trinitycommunitydev.org/#ev-2026-12-05-mountain-magic-christmas"
+  },
+  {
+   "date": "2026-12-05",
+   "day_label": "Sat · Dec 5 · 9 AM–3 PM",
+   "title": "Douglas City Fire Belles Christmas Bazaar",
+   "where": "Veterans Memorial Hall, 109 Memorial Drive, Weaverville",
+   "town": "Weaverville",
+   "category": "Market",
+   "url": "https://events.trinitycommunitydev.org/#ev-2026-12-05-douglas-city-fire-belles-christmas-bazaa"
+  },
+  {
+   "date": "2026-12-05",
+   "day_label": "Sat · Dec 5 · 5–8 PM",
+   "title": "Monthly Art Walk",
+   "where": "Downtown Weaverville",
+   "town": "Weaverville",
+   "category": "Arts",
+   "url": "https://events.trinitycommunitydev.org/#ev-2026-12-05-monthly-art-walk"
+  },
+  {
+   "date": "2026-12-05",
+   "day_label": "Sat · Dec 5 · 8–10 AM",
+   "title": "Roderick/Hayfork Senior Center Breakfast",
+   "where": "Roderick/Hayfork Senior Center, 90-A Coral Road, Hayfork",
+   "town": "Hayfork",
+   "category": "Food & Fundraisers",
+   "url": "https://events.trinitycommunitydev.org/#ev-2026-12-05-roderick-hayfork-senior-center-breakfast"
+  },
+  {
+   "date": "2026-12-05",
+   "day_label": "Sat · Dec 5 · 5:30 PM",
+   "title": "Weaverville Dawn Hospice Tree Lighting",
+   "where": "Highland Art Center, Weaverville",
+   "town": "Weaverville",
+   "category": "Community",
+   "url": "https://events.trinitycommunitydev.org/#ev-2026-12-05-weaverville-dawn-hospice-tree-lighting"
+  },
+  {
+   "date": "2026-12-06",
+   "day_label": "Sun · Dec 6 · 3 PM",
+   "title": "Weaverville Community Band and Chorus Winter Concert",
+   "where": "Trinity Alps Performing Arts Center, 30 Arbuckle Court, Weaverville",
+   "town": "Weaverville",
+   "category": "Music",
+   "url": "https://events.trinitycommunitydev.org/#ev-2026-12-06-weaverville-community-band-and-chorus-wi"
+  },
+  {
+   "date": "2026-12-08",
+   "day_label": "Tue · Dec 8 · 10–11 AM",
+   "title": "Junction City Fire Jills Meeting",
+   "where": "Junction City Community Center",
+   "town": "Junction City",
+   "category": "Community",
+   "url": "https://events.trinitycommunitydev.org/#ev-2026-12-08-junction-city-fire-jills-meeting"
+  },
+  {
+   "date": "2026-12-09",
+   "day_label": "Wed · Dec 9 · 6:30–8 PM",
+   "title": "Poetry Out Loud",
+   "where": "Trinity High School Library, Weaverville",
+   "town": "Weaverville",
+   "category": "Arts",
+   "url": "https://events.trinitycommunitydev.org/#ev-2026-12-09-poetry-out-loud"
+  },
+  {
+   "date": "2026-12-12",
+   "day_label": "Sat · Dec 12 · 11 AM–6 PM",
+   "title": "Mountain Magic Christmas",
+   "where": "Downtown Weaverville",
+   "town": "Weaverville",
+   "category": "Festival",
+   "url": "https://events.trinitycommunitydev.org/#ev-2026-12-12-mountain-magic-christmas"
+  },
+  {
+   "date": "2026-12-12",
+   "day_label": "Sat · Dec 12 · 9 AM–2 PM",
+   "title": "Blacksmith Class",
+   "where": "Jake Jackson Museum, 780 Main St., Weaverville",
+   "town": "Weaverville",
+   "category": "Talks & Learning",
+   "url": "https://events.trinitycommunitydev.org/#ev-2026-12-12-blacksmith-class"
+  },
+  {
+   "date": "2026-12-13",
+   "day_label": "Sun · Dec 13 · 9 AM–3 PM",
+   "title": "Craft Fair and Swap Meet",
+   "where": "Hayfork VFW Hall, 9201 Highway 3, Hayfork",
+   "town": "Hayfork",
+   "category": "Market",
+   "url": "https://events.trinitycommunitydev.org/#ev-2026-12-13-craft-fair-and-swap-meet"
+  },
+  {
+   "date": "2026-12-13",
+   "day_label": "Sun · Dec 13 · 4 PM",
+   "title": "Student Musician Showcase",
+   "where": "Trinity Alps Performing Arts Center, 30 Arbuckle Court, Weaverville",
+   "town": "Weaverville",
+   "category": "Music",
+   "url": "https://events.trinitycommunitydev.org/#ev-2026-12-13-student-musician-showcase"
   }
  ]
 }

@@ -57,16 +57,17 @@ def load_events(index_html):
     return json.loads(js_to_json(m.group(1)))
 
 
-TIME = re.compile(r'(\d{1,2})(?::(\d{2}))?(?:–(\d{1,2})(?::(\d{2}))?)? (AM|PM)$')
+TIME = re.compile(r'(\d{1,2})(?::(\d{2}))?(?: (AM|PM))?(?:–(\d{1,2})(?::(\d{2}))?)? (AM|PM)$')
 
 
 def start_minutes(e):
     m = TIME.search(e['dayLabel'])
     if not m:
         return -1                                      # all-day sorts first
-    h = int(m.group(1)) % 12 + (12 if m.group(5) == 'PM' else 0)
-    if m.group(3):
-        eh = int(m.group(3)) % 12 + (12 if m.group(5) == 'PM' else 0)
+    first = m.group(3) or m.group(6)                   # "9 AM–3 PM" names its own start meridiem
+    h = int(m.group(1)) % 12 + (12 if first == 'PM' else 0)
+    if m.group(4) and not m.group(3):
+        eh = int(m.group(4)) % 12 + (12 if m.group(6) == 'PM' else 0)
         if h > eh:
             h -= 12                                    # "11–2 PM" starts in the morning
     return h * 60 + int(m.group(2) or 0)

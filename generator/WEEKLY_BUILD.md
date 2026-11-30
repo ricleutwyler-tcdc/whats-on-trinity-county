@@ -48,8 +48,26 @@ from:publisher@trinityjournal.com has:attachment newer_than:9d
 ```
 Open the newest match, get the message RAW (`get_message`, messageFormat RAW), decode the
 base64url MIME, and save the `.txt` attachment. Confirm the header line reads
-`TRINITY COUNTY CALENDAR OF EVENTS M-DD-YY`. If no new calendar has arrived since the last
-run, stop and tell Ric — do not rebuild from an old one.
+`TRINITY COUNTY CALENDAR OF EVENTS M-DD-YY`.
+
+**No new calendar this week?** Still rebuild, from the newest calendar you have (Ric, Nov 29,
+2026). Over Thanksgiving no calendar came, the site stopped at Dec 4, and events Dec 5 on
+were missing. On the last scheduled run of the week (Friday evening), if nothing new has
+arrived, build from the last calendar anchored to today so the window keeps rolling forward,
+and say in the report that Wayne's calendar didn't come.
+
+### 1b. Check the Journal's online calendar too
+`https://www.trinityjournal.com/calendar/` is public (no sign-in) and lists events people
+submit on the Journal's site that never reach Wayne's email (Nov 29, 2026: Junction City Fire
+Jills, the Jake Jackson Museum blacksmith class, the Hayfork Craft Fair and Swap Meet). Fetch
+it (`curl` works; links are `/calendar/event_<id>.html`) and, for each event inside the
+window that isn't in Wayne's calendar, open its event page.
+- Add it only when the event's own description supports the date. Its repeating dates are
+  generated automatically and can be wrong: Science on Tap is listed Dec 23 while its own text
+  says November and December are off. When the text and the listed date disagree, leave it out
+  and name it in the report.
+- Add each one as a line in `extra_events.txt` (Wayne's "Mon. DD: Title, details." format),
+  ending "(From the Journal's online calendar.)", with only details the event page gives.
 
 Then check nobody has built this week already: `gh pr list --state all --limit 5`. On
 Oct 30, 2026 two sessions built the same week and had to be combined by hand. If an open

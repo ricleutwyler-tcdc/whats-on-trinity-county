@@ -108,7 +108,7 @@ REGISTRY = [
  (['craft fair','swap meet'],'market',['local','family'],False,"Browse, buy, and trade — the monthly craft fair and swap meet at the Hayfork VFW Hall."),
  (['cruisers','coffee and classics'],'cars',['visitor','local','family'],False,"Classic cars and hot rods on Main Street — grab a coffee and admire the chrome."),
  (['fly-in'],'cars',['visitor','local','family'],True,"The Lions Club's annual Fly-In BBQ in Trinity Center — barbecued tri-tip and chicken, a show 'n' shine, live music, and local vendors."),
- (['art walk'],'arts',['visitor','local','family'],True,"Weaverville's signature evening out — new gallery exhibits, receptions, music, and refreshments up and down Main Street."),
+ (['art walk'],'arts',['visitor','local','family'],True,"Weaverville's First Saturday evening downtown, with new exhibits, receptions for featured artists, and refreshments."),
  (['quilt show','quilt guild'],'arts',['visitor','local','family'],False,None),
  (['line dancing'],'dance',['local','family'],False,"Free, all-ages line dancing — beginning and intermediate instruction."),
  (['chess'],'games',['local','family'],False,"Casual chess for all levels — bring a board or just pull up a chair."),
