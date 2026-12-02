@@ -18,6 +18,32 @@ to get the form ids, then `netlify-project-services-updater` → `manage-form-su
 `get-submissions`. Fields: title, date, end_date, start_time, end_time, town, venue,
 description, cost, link, name, email, phone, send_to_journal.
 
+The Hub's form, `community-event`, is on Netlify site `trinity-community-resources-hub`
+(siteId `f6c51d49-eb55-4a07-b67e-b411d8fd52f1`, formId `6aab6926641feb00085fde40`). Its fields:
+organization, title, date, time (free text, e.g. "10:00 to 2:00"), repeats, format, location,
+cost, url, email, message. It has no Journal box, so never send these to the Journal. Treat a
+submission that is something to attend exactly like one of ours. In the log, prefix its id with
+`hub:`.
+
+## Which calendar: What's On or the Community Resources Hub (Ric, Dec 2, 2026)
+
+TCDC runs two event calendars, and each has its own form. Both forms stay: the Hub's is in
+English, Spanish and Hmong, and What's On's is in English. One rule decides where an event goes,
+whichever form it came through:
+- **Something to attend** (concerts, plays, bazaars, markets, fairs, fundraisers, classes,
+  outings) → **What's On**.
+- **A service people come to for help** (food distributions, clinics, support groups, office
+  hours, enrollment days, agency meetings) → **the Hub's calendar**
+  (https://help.trinitycommunitydev.org/events). The Hub's own events sweep (`build/SWEEP.md` in
+  `trinity-community-resources-hub`) handles these, with its own sourcing rules. Don't make a What's
+  On card; log it here as `routed to Hub` and name it in the note to Ric.
+- **Both** (a free health fair, a resource fair open to everyone) → a What's On card here, and the
+  Hub's sweep lists it there too.
+
+So this check reads the Hub's form as well (below). The Hub's sweep reads What's On's two forms
+for services. That way nothing is missed, whichever form someone used. The Coffee Creek Fireflies
+Christmas Bazaar (Dec 2, 2026) came through the Hub's form and belonged on What's On.
+
 ## What's new
 `generator/submissions_log.md` lists every submission already handled, one line each, by its
 Netlify id. Anything not in it is new. If nothing is new, stop and say so in one line.
