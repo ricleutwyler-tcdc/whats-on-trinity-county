@@ -134,7 +134,7 @@ def main():
   h1{{font-family:Georgia,'Times New Roman',serif;font-size:27pt;margin:.03in 0 .02in;line-height:1.05}}
   .span{{font-size:13pt;margin:0}}
   main{{columns:2;column-gap:.32in;padding:.18in .3in 0;flex:1}}
-  .day{{break-inside:avoid;margin:0 0 .13in}}
+  .day{{margin:0 0 .13in}} .day h2{{break-after:avoid}} li{{break-inside:avoid}}
   .day h2{{font-family:Georgia,'Times New Roman',serif;font-size:14pt;color:#14564D;margin:0 0 .04in;padding-bottom:.03in;border-bottom:1.5px solid #E8E1D3}}
   .day h2 span{{font-family:'DM Sans',system-ui,sans-serif;font-size:10.5pt;color:#6F6A5E;font-weight:600}}
   ul{{list-style:none;margin:0;padding:0}}
