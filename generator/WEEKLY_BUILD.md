@@ -54,7 +54,9 @@ base64url MIME, and save the `.txt` attachment. Confirm the header line reads
 2026). Over Thanksgiving no calendar came, the site stopped at Dec 4, and events Dec 5 on
 were missing. On the last scheduled run of the week (Friday evening), if nothing new has
 arrived, build from the last calendar anchored to today so the window keeps rolling forward,
-and say in the report that Wayne's calendar didn't come.
+and say in the report that Wayne's calendar didn't come. Skip this only if the site's
+`const WINDOW` already starts today or yesterday; an earlier rebuild that week doesn't count
+(Dec 4, 2026: a "merged in the last 6 days" test skipped, and the site stayed stuck ending Dec 14).
 
 ### 1b. Check the Journal's online calendar too
 `https://www.trinityjournal.com/calendar/` is public (no sign-in) and lists events people
