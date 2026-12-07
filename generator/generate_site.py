@@ -115,6 +115,7 @@ REGISTRY = [
  (['bingo'],'bingo',['visitor','local','family'],False,"$5 a card for 16 games, cash prizes, up at the Trinity Center KOA."),
  (['members-only karaoke'],'livemusic',['local'],False,"A members-only karaoke night for Trinity Players at the Performing Arts Center — free for members."),
  (['karaoke'],'livemusic',['visitor','local'],False,"Grab the mic — a laid-back night at the Coffee Creek Country Store."),
+ (['crafting club'],'family',['local','family'],False,"Free crafts for kids of all ages at the Lewiston Community Center. The club provides the supplies, so there's nothing to bring."),
  (['golf association'],'golf',['local'],False,"Weekly 18-hole tournament, weather permitting — open to any golfer with a handicap."),
  (['gymkhana','barrel race'],'rodeo',['local','family'],False,"Signups at 9, gymkhana at 10, barrel racing to follow — Trinity Horses and Long Ears."),
  (['ruth rodeo'],'rodeo',['visitor','local','family'],True,None),
@@ -288,9 +289,9 @@ def weekly_obj(title,item,wsat):
     for k,nt in WEEKLY_TITLE:
         if k in tl: title=nt; break
     # day + time
-    low=item.lower(); dayname=None
-    for name,idx in WD.items():
-        if name in low: dayname=name.capitalize()+'s'
+    low=item.lower()
+    days=sorted({idx:name for name,idx in WD.items() if re.search(r'\b'+name,low)}.items())
+    dayname=' & '.join(n.capitalize()+'s' for _,n in days) or None
     tm=fmt_time(item)
     sched="Weekly"+((" · "+dayname) if dayname else "")+((" · "+tm) if tm else "")
     where=extract_where(item) or "Trinity County"
@@ -306,7 +307,8 @@ def weekly_obj(title,item,wsat):
     fields.append(f'cat:"{esc(label)}", icon:"{icon}", grad:["{grad[0]}","{grad[1]}"], title:"{esc(title)}"')
     fields.append(f'where:"{esc(where)}"')
     fields.append(f'desc:"{esc(desc)}"')
-    fields.append(f'wx:null, info:J, map:"{esc(where)}, Trinity County, CA"')
+    info='info:""' if '(From ' in item else 'info:J'  # hand-added weekly events aren't on the Journal's calendar
+    fields.append(f'wx:null, {info}, map:"{esc(where)}, Trinity County, CA"')
     return "  { "+", ".join(fields)+" }"
 
 def horizon_where(e):
@@ -376,7 +378,12 @@ def main():
     # Same line format as the calendar's dated lines: "Mon. DD: Title, details."
     _ep=os.path.join(os.path.dirname(os.path.abspath(__file__)),'extra_events.txt')
     if os.path.exists(_ep):
-        dated=dated+parse_extra(open(_ep,encoding='utf-8').read(), anchor.year)
+        _et=open(_ep,encoding='utf-8').read()
+        dated=dated+parse_extra(_et, anchor.year)
+        # "Weekly: Title, details." lines are hand-added weekly events (Wayne's weekly format).
+        for _l in _et.splitlines():
+            if _l.strip().lower().startswith('weekly:'):
+                _it=_l.strip()[7:].strip(); weekly.append((clean(_it.split(',')[0]),_it))
     ws=anchor; we=anchor+datetime.timedelta(days=15)
     # nearest Saturday for weekly card dates (sort anchor)
     wsat=(ws+datetime.timedelta(days=(5-ws.weekday())%7)).isoformat()

@@ -1,5 +1,6 @@
 # Community events not in The Trinity Journal calendar (added by hand from local sources).
 # Same line format as Wayne's dated "Calendar" lines: "Mon. DD: Title, details."
+# Lines starting "Weekly:" are weekly events: "Weekly: Title, place, days and time, details."
 # Past-dated lines are harmless — the builder only shows events inside the current ~2-week window.
 Sept. 27: Escape the Drama Trap, a free relationship-skills workshop with Leslie Gabriele, PhD, 2 to 4 p.m. at 1771 Main Street, Weaverville. Calm and defensive states, relational communication, and hands-on practice. All welcome.
 Oct. 20: Pumpkin Carving Contest, Weaverville Chamber of Commerce. Register, carve, and drop off your pumpkin by today at a participating business. $15 one pumpkin, $25 two, $30 three. Judging Oct. 31, winners announced Nov. 1. Register at https://pumpkin-carving-contest.weavervilleca.org
@@ -19,3 +20,4 @@ Dec. 10: Sharing Light: Plants & Seeds, AhHome Chocolate, 1260 Main St., Weaverv
 Dec. 17: Sharing Light: Animals, AhHome Chocolate, 1260 Main St., Weaverville, 5:30 p.m. D'Arcy Geanakos leads a free crafting evening, making wool doves and bird feeders. All materials provided. Free for all ages and mobilities. (From AhHome Chocolate's flyer and Facebook post, Dec 3.)
 Dec. 20: Sharing Light: Spiral Into Winter, AhHome Chocolate, 1260 Main St., Weaverville, 6 p.m. A solstice evening to walk the spiral and light up the winter, the last of D'Arcy Geanakos's four free Sharing Light gatherings. Free for all ages and mobilities. (From AhHome Chocolate's flyer and Facebook post, Dec 3.)
 Dec. 12: Hanging Mobile Craft Workshop, Main Street Gallery, Weaverville, 1 to 3 p.m. Learn basic bead stringing and make your own mobile from Mexican alabaster, glass beads and shells. $20, $15 for youth ages 8 to 15 with an adult. (From the workshop's flyer, Dec 6.)
+Weekly: Lewiston Community Crafting Club, Lewiston Community Center, 130 Texas Street, Lewiston. Wednesdays and Fridays, 4 to 6 p.m. Open to kids of all ages. Free, and craft supplies are provided. (From the club, Dec 7.)
