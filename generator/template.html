@@ -701,7 +701,7 @@ function miniCard(e){
       <h4 class="mini-title">${e.title}</h4>
       <div class="mini-where">${e.where}</div>
       ${e.season?`<div class="mini-season">${svg('sun',12,1.8)} Seasonal · ${e.season}</div>`:''}
-      <div class="mini-links"><a href="${e.info}" target="_blank" rel="noopener">More info ↗</a><span class="dotsep">·</span><a href="${mapUrl(e.map)}" target="_blank" rel="noopener">Directions</a></div>
+      <div class="mini-links">${e.info?`<a href="${e.info}" target="_blank" rel="noopener">More info ↗</a><span class="dotsep">·</span>`:''}<a href="${mapUrl(e.map)}" target="_blank" rel="noopener">Directions</a></div>
     </div>
   </article>`;
 }
