@@ -99,7 +99,7 @@ REGISTRY = [
  (['senior center breakfast'],'food',['local','family'],False,"The senior center's monthly breakfast in Hayfork. $15 adult, $7 child."),
  (['vfw breakfast'],'food',['local','family'],False,"Third-Saturday breakfasts at both posts — Hayfork ($15) and Weaverville ($12)."),
  (['six rivers senior'],'food',['local','family'],False,"A hearty community breakfast near Ruth Lake — an easy morning stop if you're down south."),
- (['soup kitchen'],'food',['local'],False,"A free community soup kitchen at the Douglas City Fire Station."),
+ (['soup kitchen'],'food',['local'],False,"The Weaverville Church of the Nazarene's monthly soup kitchen at the Douglas City Fire Station."),
  (['farmers market'],'market',['visitor','local','family'],False,"Local produce, prepared food, and makers at the Highland Art Center meadow."),
  (['salmon meets harvest'],'festival',['visitor','local','family'],True,None),
  (['cook-off','cook off','chili cook','bake-off','bake off'],'food',['local','family'],False,None),
@@ -283,6 +283,10 @@ ATMOVIES=('  { date:"__WSAT__", weekly:true, season:"year-round", for:["visitor"
 WEEKLY_TITLE=[('chess','Chess Club'),('bingo','Bingo'),('karaoke','Saturday Karaoke'),
               ('farmers market','Weaverville Farmers Market'),
               ('golf association','Trinity Alps Golf Association')]
+# Clean venues for weekly fixtures whose raw line trips extract_where (it stops at the
+# period in "260 S." and drops the town). Reviewer catch, Dec 11, 2026.
+WEEKLY_WHERE=[('karaoke','Coffee Creek Country Store, 260 S. Derrick Flat Road, Trinity Center'),
+              ('chess','Holiday Market, 1665 Main St., Weaverville')]
 def weekly_obj(title,item,wsat):
     cat,aud,feat,rdesc,status=curate(title,item); label,icon,grad=CAT[cat]
     tl=title.lower()
@@ -295,6 +299,8 @@ def weekly_obj(title,item,wsat):
     tm=fmt_time(item)
     sched="Weekly"+((" · "+dayname) if dayname else "")+((" · "+tm) if tm else "")
     where=extract_where(item) or "Trinity County"
+    for k,nw in WEEKLY_WHERE:
+        if k in tl: where=nw; break
     desc=rdesc or make_desc(title,item)
     season=""
     ms=re.search(r'through ([A-Za-z]+\.? ?\d{0,2}|mid-[A-Za-z]+)',item,re.I)
