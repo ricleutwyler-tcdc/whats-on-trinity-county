@@ -1,34 +1,7 @@
 {
- "as_of": "2026-12-07",
+ "as_of": "2026-12-11",
  "source": "https://events.trinitycommunitydev.org/",
  "events": [
-  {
-   "date": "2026-12-08",
-   "day_label": "Tue · Dec 8 · 10–11 AM",
-   "title": "Junction City Fire Jills Meeting",
-   "where": "Junction City Community Center",
-   "town": "Junction City",
-   "category": "Community",
-   "url": "https://events.trinitycommunitydev.org/#ev-2026-12-08-junction-city-fire-jills-meeting"
-  },
-  {
-   "date": "2026-12-09",
-   "day_label": "Wed · Dec 9 · 6:30–8 PM",
-   "title": "Poetry Out Loud",
-   "where": "Trinity High School Library, Weaverville",
-   "town": "Weaverville",
-   "category": "Arts",
-   "url": "https://events.trinitycommunitydev.org/#ev-2026-12-09-poetry-out-loud"
-  },
-  {
-   "date": "2026-12-10",
-   "day_label": "Thu · Dec 10 · 5:30 PM",
-   "title": "Sharing Light: Plants & Seeds",
-   "where": "AhHome Chocolate, 1260 Main St., Weaverville",
-   "town": "Weaverville",
-   "category": "Arts",
-   "url": "https://events.trinitycommunitydev.org/#ev-2026-12-10-sharing-light-plants-seeds"
-  },
   {
    "date": "2026-12-12",
    "day_label": "Sat · Dec 12 · 11 AM–6 PM",
@@ -154,6 +127,24 @@
    "town": "Weaverville",
    "category": "Arts",
    "url": "https://events.trinitycommunitydev.org/#ev-2026-12-20-sharing-light-spiral-into-winter"
+  },
+  {
+   "date": "2026-12-23",
+   "day_label": "Wed · Dec 23 · 11 AM–1 PM",
+   "title": "Weaverville Church of the Nazarene Soup Kitchen",
+   "where": "Douglas City Fire Station, Steiner Flat Road",
+   "town": "Douglas City",
+   "category": "Food & Fundraisers",
+   "url": "https://events.trinitycommunitydev.org/#ev-2026-12-23-weaverville-church-of-the-nazarene-soup-"
+  },
+  {
+   "date": "2026-12-26",
+   "day_label": "Sat · Dec 26 · 9 AM–2 PM",
+   "title": "Blacksmith Class",
+   "where": "Jake Jackson Museum, 780 Main St., Weaverville",
+   "town": "Weaverville",
+   "category": "Talks & Learning",
+   "url": "https://events.trinitycommunitydev.org/#ev-2026-12-26-blacksmith-class"
   }
  ]
 }
