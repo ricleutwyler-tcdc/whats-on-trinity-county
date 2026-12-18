@@ -1,52 +1,7 @@
 {
- "as_of": "2026-12-11",
+ "as_of": "2026-12-17",
  "source": "https://events.trinitycommunitydev.org/",
  "events": [
-  {
-   "date": "2026-12-12",
-   "day_label": "Sat · Dec 12 · 11 AM–6 PM",
-   "title": "Mountain Magic Christmas",
-   "where": "Downtown Weaverville",
-   "town": "Weaverville",
-   "category": "Festival",
-   "url": "https://events.trinitycommunitydev.org/#ev-2026-12-12-mountain-magic-christmas"
-  },
-  {
-   "date": "2026-12-12",
-   "day_label": "Sat · Dec 12 · 9 AM–2 PM",
-   "title": "Blacksmith Class",
-   "where": "Jake Jackson Museum, 780 Main St., Weaverville",
-   "town": "Weaverville",
-   "category": "Talks & Learning",
-   "url": "https://events.trinitycommunitydev.org/#ev-2026-12-12-blacksmith-class"
-  },
-  {
-   "date": "2026-12-12",
-   "day_label": "Sat · Dec 12 · 1–3 PM",
-   "title": "Hanging Mobile Craft Workshop",
-   "where": "Main Street Gallery, Weaverville",
-   "town": "Weaverville",
-   "category": "Arts",
-   "url": "https://events.trinitycommunitydev.org/#ev-2026-12-12-hanging-mobile-craft-workshop"
-  },
-  {
-   "date": "2026-12-13",
-   "day_label": "Sun · Dec 13 · 9 AM–3 PM",
-   "title": "Craft Fair and Swap Meet",
-   "where": "Hayfork VFW Hall, 9201 Highway 3, Hayfork",
-   "town": "Hayfork",
-   "category": "Market",
-   "url": "https://events.trinitycommunitydev.org/#ev-2026-12-13-craft-fair-and-swap-meet"
-  },
-  {
-   "date": "2026-12-13",
-   "day_label": "Sun · Dec 13 · 4 PM",
-   "title": "Student Musician Showcase",
-   "where": "Trinity Alps Performing Arts Center, 30 Arbuckle Court, Weaverville",
-   "town": "Weaverville",
-   "category": "Music",
-   "url": "https://events.trinitycommunitydev.org/#ev-2026-12-13-student-musician-showcase"
-  },
   {
    "date": "2026-12-17",
    "day_label": "Thu · Dec 17 · 4–6 PM",
@@ -145,6 +100,15 @@
    "town": "Weaverville",
    "category": "Talks & Learning",
    "url": "https://events.trinitycommunitydev.org/#ev-2026-12-26-blacksmith-class"
+  },
+  {
+   "date": "2026-12-31",
+   "day_label": "Thu · Dec 31",
+   "title": "North Fork Grange New Year’s Eve Bash",
+   "where": "North Fork Grange, 131 Dutch Creek Road, Junction City",
+   "town": "Junction City",
+   "category": "Music",
+   "url": "https://events.trinitycommunitydev.org/#ev-2026-12-31-north-fork-grange-new-year-s-eve-bash"
   }
  ]
 }
