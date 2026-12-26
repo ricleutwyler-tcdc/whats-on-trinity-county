@@ -331,7 +331,7 @@ def horizon_where(e):
         return w
     m=re.match(r'([A-Z][\w’\']*(?: [A-Z][\w’\']*)*) Grange', e['title'])
     if m: return m.group(1)+" Grange"
-    for t in ('Weaverville','Lewiston','Hayfork','Trinity Center','Junction City','Douglas City','Hyampom','Salyer','Mad River','Ruth'):
+    for t in ('Weaverville','Lewiston','Hayfork','Trinity Center','Junction City','Douglas City','Hyampom','Salyer','Mad River','Ruth','Willow Creek'):
         if t.lower() in low or t.lower() in e['title'].lower(): return t
     return "Trinity County"
 
@@ -352,8 +352,10 @@ def horizon_cards(dated, we):
                      f'<div class="hz-where">{html.escape(where)}</div></div></div>')
     return "\n".join(cards)
 
-def parse_extra(text, year):
-    """Parse community 'extra' event lines ('Mon. DD: Title, details.') into dated dicts."""
+def parse_extra(text, anchor):
+    """Parse community 'extra' event lines ('Mon. DD: Title, details.') into dated dicts.
+    The lines carry no year, so each takes the year that puts it nearest the anchor: in late
+    December a 'Jan. 9' line is next year's, and in January a 'Dec.' line is last year's."""
     out=[]
     for s in text.splitlines():
         s=s.strip()
@@ -365,6 +367,8 @@ def parse_extra(text, year):
         d1=int(m.group(2)); d2=int(m.group(3)) if m.group(3) else None
         rest=m.group(4).strip()
         title=clean(rest.split(',')[0].split('.')[0])
+        year=min((anchor.year-1,anchor.year,anchor.year+1),
+                 key=lambda y: abs((datetime.date(y,mo,1)-anchor).days))
         try: sd=datetime.date(year,mo,d1)
         except ValueError: continue
         ed=None
@@ -385,7 +389,7 @@ def main():
     _ep=os.path.join(os.path.dirname(os.path.abspath(__file__)),'extra_events.txt')
     if os.path.exists(_ep):
         _et=open(_ep,encoding='utf-8').read()
-        dated=dated+parse_extra(_et, anchor.year)
+        dated=dated+parse_extra(_et, anchor)
         # "Weekly: Title, details." lines are hand-added weekly events (Wayne's weekly format).
         for _l in _et.splitlines():
             if _l.strip().lower().startswith('weekly:'):

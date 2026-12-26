@@ -62,7 +62,8 @@ and say in the report that Wayne's calendar didn't come. Skip this only if the s
 `https://www.trinityjournal.com/calendar/` is public (no sign-in) and lists events people
 submit on the Journal's site that never reach Wayne's email (Nov 29, 2026: Junction City Fire
 Jills, the Jake Jackson Museum blacksmith class, the Hayfork Craft Fair and Swap Meet). Fetch
-it (`curl` works; links are `/calendar/event_<id>.html`) and, for each event inside the
+it (`curl` works; links are `/calendar/event_<id>.html` **and** `/calendar/<category>/event_<id>.html`, such as
+`games`, `music`, `arts`: match both, or events go missing, as nearly happened Dec 25, 2026) and, for each event inside the
 window that isn't in Wayne's calendar, open its event page.
 - Add it only when the event's own description supports the date. Its repeating dates are
   generated automatically and can be wrong: Science on Tap is listed Dec 23 while its own text

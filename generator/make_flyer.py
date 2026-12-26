@@ -75,7 +75,7 @@ def start_minutes(e):
 
 def time_text(e):
     parts = e['dayLabel'].split(' · ')
-    return parts[2] if len(parts) > 2 else (parts[1] if parts[0].startswith(('Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun')) and '–' in parts[0] else 'All day')
+    return parts[2] if len(parts) > 2 else (parts[1] if parts[0].startswith(('Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun')) and '–' in parts[0] else '')  # no time in the calendar: leave it blank, never "All day"
 
 
 def plain(s):
