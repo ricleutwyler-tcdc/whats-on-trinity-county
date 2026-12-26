@@ -1,97 +1,7 @@
 {
- "as_of": "2026-12-17",
+ "as_of": "2026-12-25",
  "source": "https://events.trinitycommunitydev.org/",
  "events": [
-  {
-   "date": "2026-12-17",
-   "day_label": "Thu · Dec 17 · 4–6 PM",
-   "title": "Roderick/Hayfork Senior Center Drive-Through Dinner",
-   "where": "Roderick/Hayfork Senior Center, 90-A Coral Road, Hayfork",
-   "town": "Hayfork",
-   "category": "Food & Fundraisers",
-   "url": "https://events.trinitycommunitydev.org/#ev-2026-12-17-roderick-hayfork-senior-center-drive-thr"
-  },
-  {
-   "date": "2026-12-17",
-   "day_label": "Thu · Dec 17 · 5:30 PM",
-   "title": "Sharing Light: Animals",
-   "where": "AhHome Chocolate, 1260 Main St., Weaverville",
-   "town": "Weaverville",
-   "category": "Arts",
-   "url": "https://events.trinitycommunitydev.org/#ev-2026-12-17-sharing-light-animals"
-  },
-  {
-   "date": "2026-12-18",
-   "day_label": "Fri · Dec 18 · 7–9 PM",
-   "title": "Line dancing at the Tangle Blue Saloon",
-   "where": "Tangle Blue Saloon, 160 Nugget Lane, Weaverville",
-   "town": "Weaverville",
-   "category": "Dance",
-   "url": "https://events.trinitycommunitydev.org/#ev-2026-12-18-line-dancing-at-the-tangle-blue-saloon"
-  },
-  {
-   "date": "2026-12-18",
-   "day_label": "Fri · Dec 18 · 7 PM",
-   "title": "Marc Griffiths, Ventriloquist",
-   "where": "Trinity Alps Performing Arts Center, 30 Arbuckle Court, Weaverville",
-   "town": "Weaverville",
-   "category": "Arts",
-   "url": "https://events.trinitycommunitydev.org/#ev-2026-12-18-marc-griffiths-ventriloquist"
-  },
-  {
-   "date": "2026-12-19",
-   "day_label": "Sat · Dec 19 · 11 AM–6 PM",
-   "title": "Mountain Magic Christmas",
-   "where": "Downtown Weaverville",
-   "town": "Weaverville",
-   "category": "Festival",
-   "url": "https://events.trinitycommunitydev.org/#ev-2026-12-19-mountain-magic-christmas"
-  },
-  {
-   "date": "2026-12-19",
-   "day_label": "Sat · Dec 19 · 10 AM–2 PM",
-   "title": "Baby Moccasins Class",
-   "where": "Wintu Educational & Cultural Council, 140 S. Miner St., Weaverville",
-   "town": "Weaverville",
-   "category": "Talks & Learning",
-   "url": "https://events.trinitycommunitydev.org/#ev-2026-12-19-baby-moccasins-class"
-  },
-  {
-   "date": "2026-12-19",
-   "day_label": "Sat · Dec 19 · 6 PM",
-   "title": "Christmas Parade of Lights",
-   "where": "Downtown Weaverville",
-   "town": "Weaverville",
-   "category": "Festival",
-   "url": "https://events.trinitycommunitydev.org/#ev-2026-12-19-christmas-parade-of-lights"
-  },
-  {
-   "date": "2026-12-19",
-   "day_label": "Sat · Dec 19 · 8–11 AM",
-   "title": "VFW Breakfasts",
-   "where": "VFW Hall, Hayfork, and Veterans Memorial Hall, Weaverville",
-   "town": "Hayfork",
-   "category": "Food & Fundraisers",
-   "url": "https://events.trinitycommunitydev.org/#ev-2026-12-19-vfw-breakfasts"
-  },
-  {
-   "date": "2026-12-20",
-   "day_label": "Sun · Dec 20 · 6 PM",
-   "title": "Sharing Light: Spiral Into Winter",
-   "where": "AhHome Chocolate, 1260 Main St., Weaverville",
-   "town": "Weaverville",
-   "category": "Arts",
-   "url": "https://events.trinitycommunitydev.org/#ev-2026-12-20-sharing-light-spiral-into-winter"
-  },
-  {
-   "date": "2026-12-23",
-   "day_label": "Wed · Dec 23 · 11 AM–1 PM",
-   "title": "Weaverville Church of the Nazarene Soup Kitchen",
-   "where": "Douglas City Fire Station, Steiner Flat Road",
-   "town": "Douglas City",
-   "category": "Food & Fundraisers",
-   "url": "https://events.trinitycommunitydev.org/#ev-2026-12-23-weaverville-church-of-the-nazarene-soup-"
-  },
   {
    "date": "2026-12-26",
    "day_label": "Sat · Dec 26 · 9 AM–2 PM",
@@ -103,12 +13,39 @@
   },
   {
    "date": "2026-12-31",
-   "day_label": "Thu · Dec 31",
+   "day_label": "Thu · Dec 31 · 8 PM",
    "title": "North Fork Grange New Year’s Eve Bash",
    "where": "North Fork Grange, 131 Dutch Creek Road, Junction City",
    "town": "Junction City",
    "category": "Music",
    "url": "https://events.trinitycommunitydev.org/#ev-2026-12-31-north-fork-grange-new-year-s-eve-bash"
+  },
+  {
+   "date": "2027-01-02",
+   "day_label": "Sat · Jan 2 · 5–8 PM",
+   "title": "Monthly Art Walk",
+   "where": "Downtown Weaverville",
+   "town": "Weaverville",
+   "category": "Arts",
+   "url": "https://events.trinitycommunitydev.org/#ev-2027-01-02-monthly-art-walk"
+  },
+  {
+   "date": "2027-01-02",
+   "day_label": "Sat · Jan 2 · 8–10 AM",
+   "title": "Roderick/Hayfork Senior Center Breakfast",
+   "where": "Roderick/Hayfork Senior Center, 90-A Coral Road, Hayfork",
+   "town": "Hayfork",
+   "category": "Food & Fundraisers",
+   "url": "https://events.trinitycommunitydev.org/#ev-2027-01-02-roderick-hayfork-senior-center-breakfast"
+  },
+  {
+   "date": "2027-01-09",
+   "day_label": "Sat · Jan 9 · 5–8 PM",
+   "title": "Hayfork Lions Club Roller Skating Night",
+   "where": "Trinity County Fairgrounds, 6000 Highway 3, Hayfork",
+   "town": "Hayfork",
+   "category": "Family",
+   "url": "https://events.trinitycommunitydev.org/#ev-2027-01-09-hayfork-lions-club-roller-skating-night"
   }
  ]
 }
