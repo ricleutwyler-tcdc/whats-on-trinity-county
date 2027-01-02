@@ -1,24 +1,15 @@
 {
- "as_of": "2026-12-25",
+ "as_of": "2027-01-01",
  "source": "https://events.trinitycommunitydev.org/",
  "events": [
   {
-   "date": "2026-12-26",
-   "day_label": "Sat · Dec 26 · 9 AM–2 PM",
-   "title": "Blacksmith Class",
-   "where": "Jake Jackson Museum, 780 Main St., Weaverville",
-   "town": "Weaverville",
-   "category": "Talks & Learning",
-   "url": "https://events.trinitycommunitydev.org/#ev-2026-12-26-blacksmith-class"
-  },
-  {
-   "date": "2026-12-31",
-   "day_label": "Thu · Dec 31 · 8 PM",
-   "title": "North Fork Grange New Year’s Eve Bash",
-   "where": "North Fork Grange, 131 Dutch Creek Road, Junction City",
-   "town": "Junction City",
-   "category": "Music",
-   "url": "https://events.trinitycommunitydev.org/#ev-2026-12-31-north-fork-grange-new-year-s-eve-bash"
+   "date": "2027-01-02",
+   "day_label": "Sat · Jan 2 · 8–10 AM",
+   "title": "Roderick/Hayfork Senior Center Breakfast",
+   "where": "Roderick/Hayfork Senior Center, 90-A Coral Road, Hayfork",
+   "town": "Hayfork",
+   "category": "Food & Fundraisers",
+   "url": "https://events.trinitycommunitydev.org/#ev-2027-01-02-roderick-hayfork-senior-center-breakfast"
   },
   {
    "date": "2027-01-02",
@@ -30,15 +21,6 @@
    "url": "https://events.trinitycommunitydev.org/#ev-2027-01-02-monthly-art-walk"
   },
   {
-   "date": "2027-01-02",
-   "day_label": "Sat · Jan 2 · 8–10 AM",
-   "title": "Roderick/Hayfork Senior Center Breakfast",
-   "where": "Roderick/Hayfork Senior Center, 90-A Coral Road, Hayfork",
-   "town": "Hayfork",
-   "category": "Food & Fundraisers",
-   "url": "https://events.trinitycommunitydev.org/#ev-2027-01-02-roderick-hayfork-senior-center-breakfast"
-  },
-  {
    "date": "2027-01-09",
    "day_label": "Sat · Jan 9 · 5–8 PM",
    "title": "Hayfork Lions Club Roller Skating Night",
@@ -46,6 +28,42 @@
    "town": "Hayfork",
    "category": "Family",
    "url": "https://events.trinitycommunitydev.org/#ev-2027-01-09-hayfork-lions-club-roller-skating-night"
+  },
+  {
+   "date": "2027-01-10",
+   "day_label": "Sun · Jan 10 · 9 AM–3 PM",
+   "title": "Craft Fair and Swap Meet",
+   "where": "Hayfork VFW Hall, 9201 Highway 3, Hayfork",
+   "town": "Hayfork",
+   "category": "Market",
+   "url": "https://events.trinitycommunitydev.org/#ev-2027-01-10-craft-fair-and-swap-meet"
+  },
+  {
+   "date": "2027-01-12",
+   "day_label": "Tue · Jan 12 · 10–11 AM",
+   "title": "Junction City Fire Jills Meeting",
+   "where": "Junction City Community Center",
+   "town": "Junction City",
+   "category": "Community",
+   "url": "https://events.trinitycommunitydev.org/#ev-2027-01-12-junction-city-fire-jills-meeting"
+  },
+  {
+   "date": "2027-01-15",
+   "day_label": "Fri · Jan 15 · 7–9 PM",
+   "title": "Line dancing at the Tangle Blue Saloon",
+   "where": "Tangle Blue Saloon, 160 Nugget Lane, Weaverville",
+   "town": "Weaverville",
+   "category": "Dance",
+   "url": "https://events.trinitycommunitydev.org/#ev-2027-01-15-line-dancing-at-the-tangle-blue-saloon"
+  },
+  {
+   "date": "2027-01-16",
+   "day_label": "Sat · Jan 16 · 8–11 AM",
+   "title": "VFW Breakfasts",
+   "where": "VFW Hall, Hayfork, and Veterans Memorial Hall, Weaverville",
+   "town": "Hayfork",
+   "category": "Food & Fundraisers",
+   "url": "https://events.trinitycommunitydev.org/#ev-2027-01-16-vfw-breakfasts"
   }
  ]
 }
